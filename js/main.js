@@ -1,6 +1,6 @@
 
 // Configura aquí el correo que recibirá los mensajes del formulario.
-const CONTACT_EMAIL = ""; // Ejemplo: "contacto@tudominio.com"
+const CONTACT_EMAIL = "valencardona220805@gmail.com"; // Ejemplo: "contacto@tudominio.com"
 
 // Menú de navegación para dispositivos móviles
 const menuButton = document.querySelector(".menu-toggle");
